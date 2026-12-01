@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<!-- Runs the backup every night at 21:05. Copy to ~/Library/LaunchAgents/ and change the path. -->
+<plist version="1.0"><dict>
+  <key>Label</key><string>com.example.brain-vault</string>
+  <key>ProgramArguments</key><array><string>/bin/bash</string><string>/Users/YOU/brain-vault-public/backup.sh</string></array>
+  <key>StartCalendarInterval</key><dict><key>Hour</key><integer>21</integer><key>Minute</key><integer>5</integer></dict>
+  <key>StandardOutPath</key><string>/tmp/brain-vault.log</string>
+  <key>StandardErrorPath</key><string>/tmp/brain-vault.log</string>
+</dict></plist>

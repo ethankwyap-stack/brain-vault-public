@@ -1,0 +1,9 @@
+* filter=git-crypt diff=git-crypt
+README.md !filter !diff
+RESTORE.md !filter !diff
+last-run.txt !filter !diff
+.gitattributes !filter !diff
+.gitignore !filter !diff
+.gitleaks.toml !filter !diff
+.gitleaksignore !filter !diff
+.github/** !filter !diff
